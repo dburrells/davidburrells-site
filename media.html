@@ -17,7 +17,7 @@
 <meta property="og:url" content="https://www.davidburrells.co.uk/media.html">
 <meta property="og:image" content="https://www.davidburrells.co.uk/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -208,7 +208,7 @@
     <div class="legal"><span>&copy; 2026 Dave Burrells. Views expressed here are my own.</span><span><a href="privacy.html">Privacy</a></span></div>
   </div>
 </footer>
-<script src="main.js" defer></script>
+<script src="main.js?v=2" defer></script>
 <script>document.querySelectorAll("[data-yt]").forEach(function(b){b.addEventListener("click",function(){var f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+b.dataset.yt+"?autoplay=1&start=0";f.title="Video player";f.allow="autoplay; encrypted-media; picture-in-picture";f.allowFullscreen=true;f.className="video-frame";b.replaceWith(f);});});</script>
 <script>document.querySelectorAll("[data-copy]").forEach(function(b){b.addEventListener("click",function(){var el=document.getElementById(b.dataset.copy),t=Array.prototype.map.call(el.parentNode.querySelectorAll("p"),function(p){return p.textContent}).join("\n\n");function done(){b.textContent="Copied";setTimeout(function(){b.textContent="Copy"},1800)}if(navigator.clipboard){navigator.clipboard.writeText(t).then(done,function(){})}else{done()}})});</script>
 </body>
