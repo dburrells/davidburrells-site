@@ -436,3 +436,7 @@ blockquote.big footer strong { display: block; color: var(--on-dark); font-weigh
 @media (min-width: 64.01rem) { .site-footer .social { gap: 0; } .site-footer nav, .site-footer .foot-nav, .site-footer ul { column-gap: 1.1rem; } }
 /* Cookie choice sits bottom right as a slim box, clear of the opening text and sign-up button. */
 @media (min-width: 52.01rem) { .consent { left: auto; right: 1rem; } }
+
+/* Longer menu label: keep it on one line at tablet widths */
+.nav a { white-space: nowrap; }
+@media (min-width: 52.01rem) and (max-width: 62rem) { .nav { gap: 1.1rem; } .nav ul { gap: 1.05rem; } .nav a { font-size: 0.8125rem; } }
