@@ -90,7 +90,18 @@
   if (CONFIG.GA_ID) {
     var consent = readConsent();
     if (consent === "granted") loadAnalytics();
-    else if (consent !== "denied") showBanner();
+    else if (consent !== "denied") {
+      // On phones the box would cover the opening buttons, so wait for a scroll.
+      // Analytics stays off until the visitor accepts, so nothing is lost by waiting.
+      if (window.matchMedia("(max-width: 52rem)").matches) {
+        var onScroll = function () {
+          if (window.scrollY < window.innerHeight * 0.6) return;
+          window.removeEventListener("scroll", onScroll);
+          if (!readConsent()) showBanner();
+        };
+        window.addEventListener("scroll", onScroll, { passive: true });
+      } else showBanner();
+    }
 
     var legal = document.querySelector(".legal");
     if (legal) {

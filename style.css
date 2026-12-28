@@ -434,3 +434,5 @@ blockquote.big footer strong { display: block; color: var(--on-dark); font-weigh
 }
 .timeline.told p + p { margin-top: 0.75rem; }
 @media (min-width: 64.01rem) { .site-footer .social { gap: 0; } .site-footer nav, .site-footer .foot-nav, .site-footer ul { column-gap: 1.1rem; } }
+/* Cookie choice sits bottom right as a slim box, clear of the opening text and sign-up button. */
+@media (min-width: 52.01rem) { .consent { left: auto; right: 1rem; } }
