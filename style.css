@@ -394,3 +394,29 @@ blockquote.big footer strong { display: block; color: var(--on-dark); font-weigh
 .video-poster[style*="--thumb"] { background: linear-gradient(to top, rgba(10,15,26,.88) 0%, rgba(10,15,26,.25) 55%, rgba(10,15,26,.1) 100%), var(--thumb) center / cover no-repeat, var(--navy); }
 .video-poster[style*="--thumb"] .poster-label { text-shadow: 0 1px 12px rgba(0,0,0,.6); }
 .video-poster.yt-poster.has-photo { background: linear-gradient(to top, rgba(10,15,26,.85) 0%, rgba(10,15,26,.2) 60%, rgba(10,15,26,.1) 100%), url(stage.jpg) 88% center / cover no-repeat, var(--navy); }
+
+/* ---------- Home, December 2026 ---------- */
+.split figure.home-portrait { max-width: 30rem; width: 100%; }
+.chart-panel h3, .hero h1 { text-wrap: balance; }
+.cards.three { grid-template-columns: repeat(3, 1fr); }
+.chart-panel { background: var(--navy); color: var(--on-dark); border-radius: 4px; padding: clamp(1.5rem, 3vw, 2.5rem); min-width: 0; }
+.chart-panel h3 { font-size: 1.7rem; }
+.chart-key { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; font-size: 0.875rem; color: #D6DCE6; margin: 0.75rem 0 1.75rem; }
+.chart-key b { display: inline-block; width: 0.7rem; height: 0.7rem; margin-right: 0.5rem; background: #7F8DA3; }
+.chart-key b.spent { background: var(--gold); }
+.bar-row { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); align-items: center; margin-bottom: 1.1rem; font-size: 0.9375rem; }
+.bar { display: flex; align-items: center; gap: 0.6rem; line-height: 1; margin: 0.3rem 0; color: #D6DCE6; }
+.bar i { display: block; height: 0.9rem; background: #7F8DA3; }
+.bar.spent { color: var(--on-dark); font-weight: 600; }
+.bar.spent i { background: var(--gold); }
+.chart-src { font-size: 0.8125rem; color: var(--on-dark-muted); margin: 1.5rem 0 0; }
+.test-lede { max-width: 38rem; font-size: 1.0625rem; margin: 1.25rem 0 3rem; }
+.timeline.told { margin-top: clamp(3rem, 6vw, 5rem); }
+.follow-act { justify-self: end; max-width: 22rem; }
+.follow-act p { font-size: 0.875rem; margin: 1rem 0 0; }
+@media (max-width: 64rem) { .cards.three { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 52rem) {
+  .cards.three { grid-template-columns: 1fr; }
+  .follow-act { justify-self: start; }
+  .timeline.told li { grid-template-columns: 1fr; gap: 0.4rem; }
+}
