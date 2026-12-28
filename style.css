@@ -433,3 +433,4 @@ blockquote.big footer strong { display: block; color: var(--on-dark); font-weigh
   .cards.three .card-body { padding: 1.1rem 1.2rem; }
 }
 .timeline.told p + p { margin-top: 0.75rem; }
+@media (min-width: 64.01rem) { .site-footer .social { gap: 0; } .site-footer nav, .site-footer .foot-nav, .site-footer ul { column-gap: 1.1rem; } }
